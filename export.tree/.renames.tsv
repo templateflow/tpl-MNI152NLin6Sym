@@ -1,5 +1,0 @@
-old_path	new_path
-tpl-MNI152NLin6Sym_res-01_T1w.nii.gz	tpl-MNI152NLin6Sym_res-1_T1w.nii.gz
-tpl-MNI152NLin6Sym_res-01_desc-brain_mask.nii.gz	tpl-MNI152NLin6Sym_res-1_desc-brain_mask.nii.gz
-tpl-MNI152NLin6Sym_res-01_desc-eye_mask.nii.gz	tpl-MNI152NLin6Sym_res-2_desc-eye_mask.nii.gz
-tpl-MNI152NLin6Sym_res-01_desc-head_mask.nii.gz	tpl-MNI152NLin6Sym_res-1_desc-head_mask.nii.gz
