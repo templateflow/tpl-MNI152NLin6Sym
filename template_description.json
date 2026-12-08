@@ -15,7 +15,6 @@
   "Identifier": "MNI152NLin6Sym",
   "License": "LicenseRef-HPND-MNI",
   "Name": "ICBM 152 non-linear 6th Generation Symmetric Average Brain Stereotaxic Registration Model",
-  "RRID": "RRID:SCR_008364",
   "ReferencesAndLinks": [
     "https://doi.org/10.1007/11866763_8",
     "https://nist.mni.mcgill.ca/mni-icbm152-non-linear-6th-generation-symmetric-average-brain-stereotaxic-registration-model/"
